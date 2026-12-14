@@ -1,0 +1,28 @@
+@import "tailwindcss";
+
+#main {
+  border: none;
+}
+@layer base {
+  body {
+    @apply bg-slate-50 text-slate-900;
+  }
+  :focus-visible {
+    outline: 3px solid #1d4ed8;
+    outline-offset: 3px;
+  }
+  button,
+  input,
+  select {
+    min-height: 44px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation: none !important;
+    transition: none !important;
+    scroll-behavior: auto !important;
+  }
+}
